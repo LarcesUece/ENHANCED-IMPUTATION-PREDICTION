@@ -1,75 +1,75 @@
 # ENHANCED-IMPUTATION-PREDICTION
 
-## 📋 Visão Geral
+## 📋 Overview
 
-Este projeto implementa um sistema de imputação e predição de dados de séries temporais com comparação entre métodos de stacking e modelos baseline.
+This project implements a time series data imputation and prediction system with comparison between stacking methods and baseline models.
 
-## 🚀 Como Começar
+## 🚀 Getting Started
 
-Este projeto segue um fluxo de execução em **duas etapas principais**:
+This project follows a two-stage execution workflow:
 
-### **Etapa 1: Imputation (Imputação de Dados)**
+### **Stage 1: Imputation (Data Imputation)**
 
-O primeiro passo é executar o notebook de imputação:
+The first step is to run the imputation notebook:
 
 ```
 code/imputation/imputation.ipynb
 ```
 
-Este notebook realiza:
-- Carregamento e preparação dos dados originais
-- Aplicação de diferentes métodos de imputação (KNNImputer, BackwardFill, ForwardFill, Mean, Median)
-- Geração dos arquivos imputados na pasta `datasets/imputed-series/`
+This notebook performs:
+- Loading and preparation of original data
+- Application of different imputation methods (KNNImputer, BackwardFill, ForwardFill, Mean, Median)
+- Generation of imputed files in the `datasets/imputed-series/` folder
 
-**Como executar:**
-1. Abra o notebook `code/imputation/imputation.ipynb`
-2. Execute todas as células do notebook
-3. Aguarde a conclusão da imputação dos dados
+**How to run:**
+1. Open the notebook `code/imputation/imputation.ipynb`
+2. Execute all notebook cells
+3. Wait for the data imputation to complete
 
-### **Etapa 2: Prediction Model Training (Treinamento de Modelos)**
+### **Stage 2: Prediction Model Training**
 
-Após a conclusão da imputação, siga as instruções detalhadas em:
+After completing the imputation, follow the detailed instructions in:
 
 ```
 prediction_stacking_vs_baseline/Prediction_Model_Trainer.md
 ```
 
-Este documento contém:
-- Instruções para treinamento dos modelos de predição
-- Comparação entre método de stacking e modelos baseline
-- Exemplos de como executar os scripts de treinamento
-- Interpretação dos resultados
+This document contains:
+- Instructions for training prediction models
+- Comparison between stacking method and baseline models
+- Examples of how to run training scripts
+- Results interpretation
 
-## 📁 Estrutura do Projeto
+## 📁 Project Structure
 
 ```
 ├── code/
-│   ├── analysis/              # Scripts de análise
-│   ├── imputation/            # Notebook de imputação ⭐ (Executar primeiro!)
-│   └── pre-process-series/    # Pré-processamento
+│   ├── analysis/              # Analysis scripts
+│   ├── imputation/            # Imputation notebook ⭐ (Run first!)
+│   └── pre-process-series/    # Pre-processing
 ├── datasets/
-│   ├── originals/             # Dados originais
-│   └── imputed-series/        # Dados após imputação (gerado na Etapa 1)
+│   ├── originals/             # Original data
+│   └── imputed-series/        # Data after imputation (generated in Stage 1)
 ├── prediction_stacking_vs_baseline/
-│   ├── Prediction_Model_Trainer.md  # ⭐ Instruções de execução (Etapa 2)
-│   ├── trainer_model/               # Scripts de treinamento
-│   └── graphics_comparison/         # Visualizações
-└── results/                   # Resultados finais
+│   ├── Prediction_Model_Trainer.md  # ⭐ Execution instructions (Stage 2)
+│   ├── trainer_model/               # Training scripts
+│   └── graphics_comparison/         # Visualizations
+└── results/                   # Final results
 ```
 
-## ✅ Checklist de Execução
+## ✅ Execution Checklist
 
-- [ ] 1. Rodar o notebook: `code/imputation/imputation.ipynb`
-- [ ] 2. Verificar se os dados foram gerados em `datasets/imputed-series/`
-- [ ] 3. Ler e seguir as instruções em `prediction_stacking_vs_baseline/Prediction_Model_Trainer.md`
-- [ ] 4. Executar os scripts de treinamento conforme as instruções
-- [ ] 5. Analisar os resultados em `results/`
+- [ ] 1. Run the notebook: `code/imputation/imputation.ipynb`
+- [ ] 2. Verify data was generated in `datasets/imputed-series/`
+- [ ] 3. Read and follow instructions in `prediction_stacking_vs_baseline/Prediction_Model_Trainer.md`
+- [ ] 4. Execute training scripts according to instructions
+- [ ] 5. Analyze results in `results/`
 
-## 📖 Mais Informações
+## 📖 More Information
 
-Para detalhes técnicos sobre o treinamento dos modelos e comparação de resultados, consulte:
+For technical details about model training and results comparison, see:
 - [Prediction Model Trainer Documentation](prediction_stacking_vs_baseline/Prediction_Model_Trainer.md)
 
-## 📝 Requisitos
+## 📝 Requirements
 
-Verifique o arquivo `requirements.txt` para todas as dependências necessárias.
+Check the `requirements.txt` file for all required dependencies.
